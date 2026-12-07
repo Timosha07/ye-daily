@@ -1,0 +1,514 @@
+[
+  {
+    "id": "c_grammys_2005",
+    "text": "Everybody wanted to know what I would do if I didn't win. I guess we'll never know.",
+    "date": "2005-02-13",
+    "source": "interview",
+    "sourceLabel": "47th Grammy Awards",
+    "tags": ["exam", "confidence", "hustle"],
+    "score": 100
+  },
+  {
+    "id": "c_fan_of_myself_2013",
+    "text": "If you're a Kanye West fan, you're not a fan of me. You're a fan of yourself. You will believe in yourself.",
+    "date": "2013-09-23",
+    "source": "interview",
+    "sourceLabel": "Zane Lowe · BBC Radio 1",
+    "tags": ["confidence", "exam", "mindset"],
+    "score": 100
+  },
+  {
+    "id": "c_everything_im_not_2007",
+    "text": "Everything I'm not made me everything I am.",
+    "date": "2007-09-11",
+    "source": "interview",
+    "sourceLabel": "Everything I Am · Graduation",
+    "tags": ["resilience", "confidence", "exam", "mindset"],
+    "score": 100
+  },
+  {
+    "id": "c_flyness_2010",
+    "text": "Believe in your flyness... conquer your shyness.",
+    "date": "2010-08-18",
+    "source": "tweet",
+    "tags": ["exam", "confidence", "mindset"],
+    "score": 99
+  },
+  {
+    "id": "c_writing_history_2013",
+    "text": "I feel like I'm too busy writing history to read it.",
+    "date": "2013-09-23",
+    "source": "interview",
+    "sourceLabel": "Zane Lowe · BBC Radio 1",
+    "tags": ["exam", "hustle", "confidence", "creativity"],
+    "score": 99
+  },
+  {
+    "id": "c_shoot_for_stars_2007",
+    "text": "Shoot for the stars, so if you fall you land on a cloud.",
+    "date": "2007-09-11",
+    "source": "interview",
+    "sourceLabel": "Homecoming · Graduation",
+    "tags": ["exam", "confidence", "resilience", "mindset"],
+    "score": 99
+  },
+  {
+    "id": "c_giving_up_harder",
+    "text": "For me giving up is way harder than trying.",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["exam", "resilience", "prep", "hustle"],
+    "score": 99
+  },
+  {
+    "id": "c_pursuit_awesomeness",
+    "text": "I'm on the pursuit of awesomeness, excellence is the bare minimum.",
+    "date": "2013-06-11",
+    "source": "interview",
+    "sourceLabel": "Ye Archive",
+    "tags": ["exam", "prep", "hustle", "confidence"],
+    "score": 99
+  },
+  {
+    "id": "c_winning_only_option",
+    "text": "Winning is the only option",
+    "date": "2020-09-16",
+    "source": "tweet",
+    "tags": ["exam", "confidence", "hustle"],
+    "score": 99
+  },
+  {
+    "id": "c_greatest_award",
+    "text": "My greatest award is what I'm about to do.",
+    "date": "2015-03-02",
+    "source": "interview",
+    "sourceLabel": "Ye Archive",
+    "tags": ["exam", "hustle", "confidence", "creativity"],
+    "score": 99
+  },
+  {
+    "id": "c_be_amazing",
+    "text": "People always tell you 'Be humble. Be humble.' When was the last time someone told you to be amazing? Be great! Be awesome! Be awesome!",
+    "date": "2013-09-23",
+    "source": "interview",
+    "sourceLabel": "Zane Lowe · BBC Radio 1",
+    "tags": ["exam", "confidence", "mindset"],
+    "score": 99
+  },
+  {
+    "id": "c_nothing_promised_2018",
+    "text": "Nothing in life is promised except death.",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["resilience", "mindset", "exam", "hustle"],
+    "score": 98
+  },
+  {
+    "id": "c_rising_sun_2012",
+    "text": "Keep your nose out the sky, keep your heart to god, and keep your face to the rising sun.",
+    "date": "2012-03-14",
+    "source": "tweet",
+    "tags": ["mindset", "resilience", "exam"],
+    "score": 98
+  },
+  {
+    "id": "c_distraction_2018",
+    "text": "Distraction is the enemy of vision",
+    "date": "2018-04-17",
+    "source": "tweet",
+    "tags": ["prep", "hustle", "mindset", "creativity"],
+    "score": 99
+  },
+  {
+    "id": "c_protect_create_2018",
+    "text": "You have to protect your ability to create at all cost",
+    "date": "2018-04-17",
+    "source": "tweet",
+    "tags": ["creativity", "prep", "mindset"],
+    "score": 98
+  },
+  {
+    "id": "c_to_be_great_2018",
+    "text": "to be great is to be misunderstood",
+    "date": "2018-04-24",
+    "source": "tweet",
+    "tags": ["exam", "confidence", "resilience"],
+    "score": 98
+  },
+  {
+    "id": "c_foresight_2018",
+    "text": "If your foresight is incredible Stay stubborn to your vision",
+    "date": "2018-04-24",
+    "source": "tweet",
+    "tags": ["confidence", "creativity", "prep", "exam"],
+    "score": 98
+  },
+  {
+    "id": "c_be_fearless_2018",
+    "text": "be fearless. Express what you feel not what you've been programmed to think.",
+    "date": "2018-04-21",
+    "source": "tweet",
+    "tags": ["exam", "confidence", "mindset"],
+    "score": 98
+  },
+  {
+    "id": "c_greatest_day_2018",
+    "text": "today will be the greatest day so far. Life keeps getting better and better.",
+    "date": "2018-04-19",
+    "source": "tweet",
+    "tags": ["exam", "mindset", "confidence"],
+    "score": 98
+  },
+  {
+    "id": "c_glass_overflowing",
+    "text": "You can't look at a glass half full or empty if it's overflowing.",
+    "date": "2018-04-21",
+    "source": "tweet",
+    "tags": ["confidence", "mindset", "exam"],
+    "score": 97
+  },
+  {
+    "id": "c_greatest_pain_2009",
+    "text": "My greatest pain in life is that I will never be able to see myself perform live.",
+    "date": "2009-05-14",
+    "source": "interview",
+    "sourceLabel": "VH1 Storytellers",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 98
+  },
+  {
+    "id": "c_genius_2013",
+    "text": "For me to say I wasn't a genius, I'd just be lying to you and to myself.",
+    "date": "2013-10-09",
+    "source": "interview",
+    "sourceLabel": "Jimmy Kimmel Live",
+    "tags": ["confidence", "exam", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_time_oxford_2015",
+    "text": "Time is the only luxury. It's the only thing you can't get back.",
+    "date": "2015-03-02",
+    "source": "interview",
+    "sourceLabel": "Oxford Guild Lecture",
+    "tags": ["prep", "mindset", "hustle"],
+    "score": 97
+  },
+  {
+    "id": "c_please_everybody_2013",
+    "text": "People always say that you can't please everybody. I think that's a cop-out. Why not attempt it? Cause think of all the people you will please if you try.",
+    "date": "2013-06-11",
+    "source": "interview",
+    "sourceLabel": "The New York Times",
+    "tags": ["hustle", "creativity", "confidence"],
+    "score": 96
+  },
+  {
+    "id": "c_stronger_2007",
+    "text": "Work it harder, make it better, do it faster, makes us stronger.",
+    "date": "2007-07-31",
+    "source": "interview",
+    "sourceLabel": "Stronger · Graduation",
+    "tags": ["prep", "hustle", "exam"],
+    "score": 98
+  },
+  {
+    "id": "c_taking_naps_2018",
+    "text": "I be taking naps",
+    "date": "2018-06-12",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 99
+  },
+  {
+    "id": "c_freeze_death_2018",
+    "text": "If I got any cooler I would freeze to death",
+    "date": "2018-12-31",
+    "source": "tweet",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 99
+  },
+  {
+    "id": "c_water_bottle_2011",
+    "text": "I hate when I'm on a flight and I wake up with a water bottle next to me like oh great now I gotta be responsible for this water bottle",
+    "date": "2011-10-18",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 99
+  },
+  {
+    "id": "c_ping_pong_2018",
+    "text": "I'm nice at ping pong",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "classic", "confidence"],
+    "score": 98
+  },
+  {
+    "id": "c_bart_simpson_2018",
+    "text": "I leave my emojis bart Simpson color",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_fonts_2010",
+    "text": "Sometimes I get emotional over fonts",
+    "date": "2010-10-08",
+    "source": "tweet",
+    "tags": ["funny", "creativity", "classic"],
+    "score": 98
+  },
+  {
+    "id": "c_marble_table_2010",
+    "text": "Do you know where to find marble conference tables? I'm looking to have a conference... not until I get the table though",
+    "date": "2010-09-12",
+    "source": "tweet",
+    "tags": ["funny", "classic", "creativity"],
+    "score": 98
+  },
+  {
+    "id": "c_love_sleep_2010",
+    "text": "I love sleep; it's my favorite.",
+    "date": "2010-09-11",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 98
+  },
+  {
+    "id": "c_mirror_20min_2010",
+    "text": "Have you ever thought you were in love with someone but then realized you were just staring in a mirror for 20 minutes?",
+    "date": "2010-09-12",
+    "source": "tweet",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 98
+  },
+  {
+    "id": "c_friend_like_me_2018",
+    "text": "I wish I had a friend like me",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_lol_email_2016",
+    "text": "You basically can say anything to someone on an email or text as long as you put LOL at the end.",
+    "date": "2016-02-15",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_drone_christmas_2018",
+    "text": "My dad got me a drone for Christmas",
+    "date": "2018-12-25",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_fish_tank_2010",
+    "text": "Man... whatever happened to my antique fish tank?",
+    "date": "2010-08-05",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_bike_stores_2010",
+    "text": "I make awesome decisions in bike stores!!!",
+    "date": "2010-08-19",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_door_close_2010",
+    "text": "Sometimes I push the door close button on people running towards the elevator. I just need my own elevator sometimes. My sanctuary.",
+    "date": "2010-09-12",
+    "source": "tweet",
+    "tags": ["funny", "classic", "mindset"],
+    "score": 98
+  },
+  {
+    "id": "c_fur_pillow_2010",
+    "text": "Fur pillows are hard to actually sleep on",
+    "date": "2010-07-29",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_cherub_2010",
+    "text": "I specifically ordered persian rugs with cherub imagery!!! What do I have to do to get a simple persian rug with cherub imagery uuuuugh",
+    "date": "2010-08-03",
+    "source": "tweet",
+    "tags": ["funny", "classic", "creativity"],
+    "score": 97
+  },
+  {
+    "id": "c_love_me_so_much_2010",
+    "text": "I'm not even gon lie to you. I love me so much right now.",
+    "date": "2010-09-11",
+    "source": "tweet",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_consolation_2016",
+    "text": "Maybe I couldn't be skinny and tall but I'll settle for being the greatest artist of all time as a consolation",
+    "date": "2016-02-14",
+    "source": "tweet",
+    "tags": ["funny", "confidence", "classic"],
+    "score": 98
+  },
+  {
+    "id": "c_mom_zero_2010",
+    "text": "I've known my mom since I was zero years old. She is quite dope.",
+    "date": "2010-08-01",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_lonely_emojis_2018",
+    "text": "There's so many lonely emojis man",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_burn_excel_2018",
+    "text": "Burn that excel spread sheet",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "creativity", "classic"],
+    "score": 97
+  },
+  {
+    "id": "c_tweeting_legal_2018",
+    "text": "Tweeting is legal and also therapeutic",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "classic", "mindset"],
+    "score": 96
+  },
+  {
+    "id": "c_keep_squares_2018",
+    "text": "Keep squares out yo circle",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["funny", "mindset", "confidence"],
+    "score": 96
+  },
+  {
+    "id": "c_may_bike_2018",
+    "text": "Pulling up in the may bike",
+    "date": "2018-05-01",
+    "source": "tweet",
+    "tags": ["funny", "classic"],
+    "score": 95
+  },
+  {
+    "id": "c_bladerunner_2020",
+    "text": "I watch Bladerunner on repeat",
+    "date": "2020-09-20",
+    "source": "tweet",
+    "tags": ["funny", "creativity", "classic"],
+    "score": 95
+  },
+  {
+    "id": "c_manga_2020",
+    "text": "Manga all day",
+    "date": "2020-07-19",
+    "source": "tweet",
+    "tags": ["funny", "creativity", "classic"],
+    "score": 95
+  },
+  {
+    "id": "c_truth_gym_2018",
+    "text": "Truth is my goal. Controversy is my gym. I'll do a hundred reps of controversy for a 6 pack of truth",
+    "date": "2018-04-25",
+    "source": "tweet",
+    "tags": ["resilience", "confidence", "funny"],
+    "score": 97
+  },
+  {
+    "id": "c_still_greatest",
+    "text": "I still think I am the greatest.",
+    "date": "2013-09-23",
+    "source": "interview",
+    "sourceLabel": "Zane Lowe · BBC Radio 1",
+    "tags": ["confidence", "exam"],
+    "score": 97
+  },
+  {
+    "id": "c_calm_energized",
+    "text": "I feel calm but energized",
+    "date": "2018-04-20",
+    "source": "tweet",
+    "tags": ["exam", "prep", "mindset"],
+    "score": 97
+  },
+  {
+    "id": "c_wont_stop",
+    "text": "Trust me ... I won't stop",
+    "date": "2020-09-16",
+    "source": "tweet",
+    "tags": ["exam", "hustle", "resilience", "prep"],
+    "score": 98
+  },
+  {
+    "id": "c_cross_the_point",
+    "text": "People say it's enough and I got my point across ... the point isn't across until we cross the point",
+    "date": "2020-09-16",
+    "source": "tweet",
+    "tags": ["exam", "hustle", "prep", "resilience"],
+    "score": 97
+  },
+  {
+    "id": "c_warhol_2013",
+    "text": "I am Warhol. I am the number one most impactful artist of our generation. I am Shakespeare in the flesh.",
+    "date": "2013-11-26",
+    "source": "interview",
+    "sourceLabel": "Sway in the Morning",
+    "tags": ["confidence", "creativity", "classic"],
+    "score": 96
+  },
+  {
+    "id": "c_appreciate_moment",
+    "text": "If you have the opportunity to play this game of life you need to appreciate every moment. a lot of people don't appreciate the moment until it's passed.",
+    "date": "2016-02-15",
+    "source": "tweet",
+    "tags": ["mindset", "resilience"],
+    "score": 96
+  },
+  {
+    "id": "c_fear_or_love_2018",
+    "text": "Everything you do in life stems from either fear or love",
+    "date": "2018-04-17",
+    "source": "tweet",
+    "tags": ["mindset", "resilience", "exam"],
+    "score": 97
+  },
+  {
+    "id": "c_success_inspiring",
+    "text": "For me, money is not my definition of success. Inspiring people is a definition of success",
+    "date": "2015-03-02",
+    "source": "interview",
+    "sourceLabel": "Ye Archive",
+    "tags": ["mindset", "creativity", "hustle"],
+    "score": 97
+  },
+  {
+    "id": "c_comfortable_deserve",
+    "text": "We've gotten comfortable with not having what we deserve",
+    "date": "2020-09-16",
+    "source": "tweet",
+    "tags": ["hustle", "prep", "exam", "resilience"],
+    "score": 97
+  }
+]

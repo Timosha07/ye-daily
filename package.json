@@ -1,0 +1,13 @@
+{
+  "name": "ye-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YE DAILY — iOS Scriptable Home Screen Widget & Web App for authentic Kanye West tweets & quotes with On This Day mode and Gemini AI schedule matching.",
+  "scripts": {
+    "archive:fetch": "python scripts/fetch_raw_archives.py",
+    "archive:build": "python scripts/build_archive.py --offline",
+    "build": "node scripts/build_dist.js",
+    "start": "node scripts/serve_install.js",
+    "test": "node --test tests/engine.test.js"
+  }
+}
